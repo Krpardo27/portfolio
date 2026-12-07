@@ -1,6 +1,4 @@
 @import "tailwindcss";
-@import "yet-another-react-lightbox/styles.css";
-@import "yet-another-react-lightbox/plugins/thumbnails.css";
 
 body {
   background: #0b1220;
@@ -17,7 +15,9 @@ body {
 }
 
 @layer base {
-  body { @apply font-sans; }
+  body {
+    @apply font-sans;
+  }
 }
 
 @keyframes dockIn {

@@ -1,7 +1,4 @@
-"use client";
-
 import Heading from "@/shared/components/ui/Heading";
-import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -10,27 +7,9 @@ export function Hero() {
     <section className="mx-auto w-full max-w-6xl px-5 pt-24 sm:px-8 md:pt-28">
       <div className="grid items-center gap-16 md:grid-cols-[1.1fr_0.9fr] md:gap-12 lg:gap-20">
         {/* Content */}
-        <motion.div
-          initial="hidden"
-          animate="visible"
-          variants={{
-            hidden: {},
-            visible: {
-              transition: {
-                staggerChildren: 0.08,
-              },
-            },
-          }}
-          className="max-w-2xl"
-        >
+        <div className="max-w-2xl">
           {/* Availability */}
-          <motion.div
-            variants={{
-              hidden: { opacity: 0, y: 12 },
-              visible: { opacity: 1, y: 0 },
-            }}
-            className="mb-7 flex items-center gap-3"
-          >
+          <div className="mb-7 flex items-center gap-3">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
@@ -39,52 +18,29 @@ export function Hero() {
             <span className="text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
               Disponible
             </span>
-          </motion.div>
+          </div>
 
           {/* Name */}
-          <motion.div
-            variants={{
-              hidden: { opacity: 0, y: 20 },
-              visible: { opacity: 1, y: 0 },
-            }}
-          >
+          <div>
             <Heading level={1}>Kevin Pardo</Heading>
-          </motion.div>
+          </div>
 
           {/* Role */}
-          <motion.p
-            variants={{
-              hidden: { opacity: 0, y: 16 },
-              visible: { opacity: 1, y: 0 },
-            }}
-            className="mt-5 text-xl font-medium tracking-tight text-slate-300 sm:text-2xl"
-          >
+          <p className="mt-5 text-xl font-medium tracking-tight text-slate-300 sm:text-2xl">
             Full stack
             <span className="text-slate-600"> · </span>
             React & Next.js
-          </motion.p>
+          </p>
 
           {/* Description */}
-          <motion.p
-            variants={{
-              hidden: { opacity: 0, y: 16 },
-              visible: { opacity: 1, y: 0 },
-            }}
-            className="mt-5 max-w-xl text-base leading-7 text-slate-300 sm:text-lg"
-          >
+          <p className="mt-5 max-w-xl text-base leading-7 text-slate-300 sm:text-lg">
             Desarrollo interfaces y aplicaciones web con React y Next.js,
             buscando un equilibrio entre una buena experiencia de usuario,
             accesibilidad y código fácil de mantener.
-          </motion.p>
+          </p>
 
           {/* Actions */}
-          <motion.div
-            variants={{
-              hidden: { opacity: 0, y: 16 },
-              visible: { opacity: 1, y: 0 },
-            }}
-            className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4"
-          >
+          <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Link
               href="/projects"
               className="group inline-flex items-center gap-2 text-sm font-medium text-white transition-colors hover:text-blue-400"
@@ -112,20 +68,11 @@ export function Hero() {
             >
               Descargar CV
             </a>
-          </motion.div>
-        </motion.div>
+          </div>
+        </div>
 
         {/* Image */}
-        <motion.div
-          initial={{ opacity: 0, x: 20 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{
-            duration: 0.6,
-            delay: 0.15,
-            ease: "easeOut",
-          }}
-          className="relative hidden justify-center md:flex md:justify-end"
-        >
+        <div className="relative hidden justify-center md:flex md:justify-end">
           <div className="relative">
             {/* Decorative line */}
             <div
@@ -156,20 +103,11 @@ export function Hero() {
               Santiago, Chile
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
 
       {/* Bottom divider */}
-      <motion.div
-        initial={{ scaleX: 0 }}
-        animate={{ scaleX: 1 }}
-        transition={{
-          duration: 0.7,
-          delay: 0.5,
-          ease: "easeOut",
-        }}
-        className="mt-10 origin-left border-t border-white/10 md:mt-14"
-      />
+      <div className="mt-10 origin-left border-t border-white/10 md:mt-14" />
     </section>
   );
 }

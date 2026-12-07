@@ -2,6 +2,8 @@ import { getProjectBySlug, getProjects } from "@/features/projects/data/projects
 import ProjectGallery from "@/features/projects/components/ProjectGallery";
 import ProjectHighlights from "@/features/projects/components/ProjectHighlights";
 import ProjectTechStack from "@/features/projects/components/ProjectTechStack";
+import "yet-another-react-lightbox/styles.css";
+import "yet-another-react-lightbox/plugins/thumbnails.css";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
