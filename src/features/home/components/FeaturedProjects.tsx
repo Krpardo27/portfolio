@@ -42,6 +42,7 @@ export async function FeaturedProjects() {
                 title={project.title}
                 fill
                 loading={index === 0 ? "eager" : "lazy"}
+                fetchPriority={index === 0 ? "high" : undefined}
                 sizes="(min-width: 1152px) 520px, (min-width: 768px) 45vw, 90vw"
                 className="object-cover"
               />
