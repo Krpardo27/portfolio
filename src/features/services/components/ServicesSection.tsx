@@ -83,7 +83,7 @@ export function ServicesSection({
               <div className="relative grid gap-8 py-8 md:grid-cols-[80px_1fr_auto] md:items-center md:gap-10 md:py-10">
                 {/* Number */}
                 <span className="font-mono text-sm text-slate-600 transition-colors duration-300 group-hover:text-blue-500">
-                  {number} hola
+                  {number}
                 </span>
 
                 {/* Main content */}
