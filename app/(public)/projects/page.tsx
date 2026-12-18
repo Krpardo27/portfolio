@@ -1,6 +1,31 @@
 import Projects from "@/features/projects/components/Projects";
 import { getProjects } from "@/features/projects/data/projects";
 import { AnimatedSectionHeader } from "@/shared/components/ui/AnimatedSectionHeader";
+import type { Metadata } from "next";
+
+const description =
+  "Explora proyectos de desarrollo web de Kevin Pardo, desde landing pages e interfaces hasta aplicaciones fullstack.";
+
+export const metadata: Metadata = {
+  title: "Proyectos",
+  description,
+  alternates: {
+    canonical: "/projects",
+  },
+  openGraph: {
+    type: "website",
+    locale: "es_CL",
+    siteName: "Portfolio Kevin Pardo",
+    title: "Proyectos | Kevin Pardo",
+    description,
+    url: "/projects",
+  },
+  twitter: {
+    card: "summary",
+    title: "Proyectos | Kevin Pardo",
+    description,
+  },
+};
 
 export default async function ProjectsPage() {
   const projects = await getProjects();

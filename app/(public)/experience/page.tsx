@@ -1,5 +1,30 @@
 import { ExperienceTimeline } from "@/features/experience/components/ExperienceTimeline";
 import { AnimatedSectionHeader } from "@/shared/components/ui/AnimatedSectionHeader";
+import type { Metadata } from "next";
+
+const description =
+  "Conoce la trayectoria profesional de Kevin Pardo en desarrollo web y su experiencia construyendo productos digitales.";
+
+export const metadata: Metadata = {
+  title: "Experiencia profesional",
+  description,
+  alternates: {
+    canonical: "/experience",
+  },
+  openGraph: {
+    type: "website",
+    locale: "es_CL",
+    siteName: "Portfolio Kevin Pardo",
+    title: "Experiencia profesional | Kevin Pardo",
+    description,
+    url: "/experience",
+  },
+  twitter: {
+    card: "summary",
+    title: "Experiencia profesional | Kevin Pardo",
+    description,
+  },
+};
 
 export default function ExperiencePage() {
   return (
